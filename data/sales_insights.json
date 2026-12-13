@@ -2,10 +2,10 @@
   {
     "section": "price_change",
     "source": "Automated sales refresh",
-    "title": "今日变化：新增 1、公开看房/开盘 待人工确认、下架/失效 0、降价 0、涨价 0、状态变化 0、其他字段变化 3",
+    "title": "今日变化：新增 0、公开看房/开盘 待人工确认、下架/失效 0、降价 0、涨价 0、状态变化 0、其他字段变化 1",
     "url": "https://www.daft.ie/property-for-sale/dublin-22-dublin/houses?numBeds_from=3&price_to=425000&sort=priceAsc",
-    "summary": "本轮检查 179 个页面，成功核验 74 个。新房目录 5/6 个可访问，核验 24/40 个南都柏林项目详情页。二手 House 搜索覆盖 10/12 个邮区，核验 26/74 个新候选详情页。新增：11 Montpelier View, Dublin 24, D24H9X8；公开看房/开盘：无；下架/失效：无；变化：Silverbrook: price_eur None → 1500000；Silverbrook: bedrooms 5 → 4；Silverbrook: ber 'UNKNOWN' → 'A2'；21 个来源未完成刷新，已保留原核验日期。",
+    "summary": "本轮检查 193 个页面，成功核验 86 个。新房目录 6/6 个可访问，核验 37/55 个南都柏林项目详情页。二手 House 搜索覆盖 9/12 个邮区，核验 17/73 个新候选详情页。新增：无新增入选房源；公开看房/开盘：无；下架/失效：无；变化：Silverbrook, Rathfarnham, Co. Dublin: bedrooms 4 → 5；10 个来源未完成刷新，已保留原核验日期。",
     "status": "自动刷新结果",
-    "verified_at": "2026-12-12"
+    "verified_at": "2026-12-13"
   }
 ]
